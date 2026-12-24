@@ -1,0 +1,16 @@
+[project]
+name = "glassbox-transformer"
+version = "1.0.0"
+description = "A two-layer transformer small enough to understand, with a browser demo"
+requires-python = ">=3.11"
+dependencies = ["torch>=2.4", "numpy>=1.26"]
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
